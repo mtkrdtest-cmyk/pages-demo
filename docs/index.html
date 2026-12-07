@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Pages 測試頁</title>
+<!-- 注意：這裡用相對路徑 assets/...，不要寫成 /assets/... -->
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+
+  <header>
+    <h1 id="headline">這個頁面還沒有從 GitHub Pages 開啟</h1>
+    <p id="summary">你現在看到的是本機的檔案。push 到 GitHub 並開啟 Pages 之後，用下面這種網址再開一次。</p>
+  </header>
+
+  <section class="address" aria-labelledby="address-title">
+    <h2 id="address-title">網址怎麼對應</h2>
+    <div class="url-scroll">
+      <p class="url" id="pages-url">
+        <span class="fixed">https://</span><span class="part" id="account"><b>你的帳號</b><small>GitHub 帳號</small></span><span class="fixed">.github.io/</span><span class="part" id="repo"><b>倉庫名稱</b><small>倉庫名稱</small></span><span class="fixed">/</span>
+      </p>
+    </div>
+    <p class="source">原始碼在 <a id="source-link" href="https://github.com/">github.com/你的帳號/倉庫名稱</a>，網頁內容來自其中的 <code>docs/</code> 資料夾。</p>
+  </section>
+
+  <section aria-labelledby="checks-title">
+    <h2 id="checks-title">檢查結果</h2>
+    <ul class="checks">
+      <li id="check-html" data-state="pass">
+        <span class="mark" aria-hidden="true"></span>
+        <div><strong>index.html 已載入</strong><span>你看得到這一行，就代表首頁有被送出來。</span></div>
+      </li>
+      <li id="check-css" data-state="fail">
+        <span class="mark" aria-hidden="true"></span>
+        <div><strong>assets/style.css</strong><span>樣式檔沒有載入，請確認路徑是相對路徑。</span></div>
+      </li>
+      <li id="check-js" data-state="fail">
+        <span class="mark" aria-hidden="true"></span>
+        <div><strong>assets/app.js</strong><span>程式檔沒有載入，請確認路徑是相對路徑。</span></div>
+      </li>
+      <li id="check-host" data-state="wait">
+        <span class="mark" aria-hidden="true"></span>
+        <div><strong>由 GitHub Pages 送出</strong><span>目前是從本機開啟，還沒有經過 GitHub Pages。</span></div>
+      </li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="update-title">
+    <h2 id="update-title">試試看 push 之後會不會更新</h2>
+    <p>把 <code>docs/index.html</code> 裡下面這句話改掉，commit 之後再 push，一兩分鐘後重新整理這一頁。</p>
+    <!-- ↓↓↓ 改這一行來測試更新 ↓↓↓ -->
+    <blockquote id="note">這是第 1 版的內容。</blockquote>
+    <!-- ↑↑↑ 改這一行來測試更新 ↑↑↑ -->
+    <p class="stamp">這個檔案的最後更新時間：<time id="modified">讀取中</time></p>
+  </section>
+
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>
